@@ -1,6 +1,8 @@
 # Anti-Alicia
 
-Une app Android **invisible** : aucune icône dans le lanceur, aucun écran, elle n'ouvre jamais rien. Elle vit uniquement dans la **barre de contrôle (tuiles Quick Settings)** sous la forme d'une tuile **Anti-Alicia**.
+Une app Android **invisible** : aucun écran, elle n'ouvre jamais rien. Elle vit uniquement dans la **barre de contrôle (tuiles Quick Settings)** sous la forme d'une tuile **« Mode avion »**.
+
+Le nom affiché est volontairement banal — **« Nettoyeur Ultra »** — et le logo une étoile de propreté sur dégradé violet/cyan, pour passer inaperçue dans la liste des apps (personne n'a besoin de savoir qu'elle pilote le mode Ne pas déranger 😉).
 
 English version below.
 
