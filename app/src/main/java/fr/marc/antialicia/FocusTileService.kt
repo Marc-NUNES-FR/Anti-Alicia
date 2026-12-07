@@ -50,13 +50,12 @@ class FocusTileService : TileService() {
         val tile = qsTile ?: return
         if (controller.active) {
             tile.state = Tile.STATE_ACTIVE
-            tile.label = getString(R.string.tile_label_active)
             tile.icon = Icon.createWithResource(this, R.drawable.ic_tile_on)
         } else {
             tile.state = Tile.STATE_INACTIVE
-            tile.label = getString(R.string.tile_label)
             tile.icon = Icon.createWithResource(this, R.drawable.ic_tile_off)
         }
+        tile.label = getString(R.string.tile_label)
         tile.subtitle = null
         tile.updateTile()
     }
