@@ -44,7 +44,7 @@ jobs:
           SIGNING_KEYSTORE_PASSWORD: ${{ secrets.SIGNING_KEYSTORE_PASSWORD }}
           SIGNING_KEY_ALIAS: ${{ secrets.SIGNING_KEY_ALIAS }}
           SIGNING_KEY_PASSWORD: ${{ secrets.SIGNING_KEY_PASSWORD }}
-        run: ./gradlew --no-daemon --stacktrace assembleDebug assembleRelease
+        run: ./gradlew --no-daemon --stacktrace assembleDebug assembleRelease bundleRelease
 
       - name: Upload debug APK artifact
         uses: actions/upload-artifact@v7
@@ -58,4 +58,11 @@ jobs:
         with:
           name: anti-alicia-release-apk
           path: app/build/outputs/apk/release/*.apk
+          if-no-files-found: error
+
+      - name: Upload release AAB artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: anti-alicia-release-aab
+          path: app/build/outputs/bundle/release/*.aab
           if-no-files-found: error
