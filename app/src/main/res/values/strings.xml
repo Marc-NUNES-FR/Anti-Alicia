@@ -3,5 +3,4 @@
     <string name="app_name">Nettoyeur Ultra</string>
     <string name="tile_label">Mode avion</string>
     <string name="tile_label_active">Mode silence</string>
-    <string name="tile_subtitle_active">Muet + Ne pas déranger</string>
 </resources>

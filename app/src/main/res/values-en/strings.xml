@@ -3,5 +3,4 @@
     <string name="app_name">Ultra Cleaner</string>
     <string name="tile_label">Airplane mode</string>
     <string name="tile_label_active">Silent mode</string>
-    <string name="tile_subtitle_active">Silent + Do not disturb</string>
 </resources>
