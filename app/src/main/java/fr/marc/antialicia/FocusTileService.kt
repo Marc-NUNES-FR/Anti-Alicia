@@ -20,23 +20,17 @@ class FocusTileService : TileService() {
         val controller = FocusController(applicationContext)
 
         if (!controller.dndAccessGranted) {
-            startActivityAndCollapse(
-                Intent(Settings.ACTION_NOTIFICATION_POLICY_ACCESS_SETTINGS)
-                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-            )
+            openDndAccessSettings()
             refreshTile(controller)
             return
         }
 
-        val openPanel = if (controller.active) controller.deactivate() else controller.activate()
-        if (openPanel) {
-            openInternetPanel()
-        }
+        if (controller.active) controller.deactivate() else controller.activate()
         refreshTile(controller)
     }
 
-    private fun openInternetPanel() {
-        val intent = Intent(Settings.Panel.ACTION_INTERNET_CONNECTIVITY)
+    private fun openDndAccessSettings() {
+        val intent = Intent(Settings.ACTION_NOTIFICATION_POLICY_ACCESS_SETTINGS)
             .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
             val pendingIntent = PendingIntent.getActivity(

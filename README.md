@@ -1,6 +1,6 @@
 # Anti-Alicia
 
-Une app Android **invisible** : aucune icône dans le lanceur, aucun écran. Elle vit uniquement dans la **barre de contrôle (tuiles Quick Settings)** sous forme d'un bouton façon « mode avion ».
+Une app Android **invisible** : aucune icône dans le lanceur, aucun écran, elle n'ouvre jamais rien. Elle vit uniquement dans la **barre de contrôle (tuiles Quick Settings)** sous la forme d'une tuile **Anti-Alicia**.
 
 English version below.
 
@@ -8,23 +8,18 @@ English version below.
 
 Un appui sur la tuile **Anti-Alicia** :
 
-- ** Coupe internet** (Wi-Fi / données), sans passer par le vrai mode avion — les appels et SMS continuent de fonctionner ;
-- Active le **mode silencieux / muet** ;
-- Active le mode **Ne pas déranger (NPD)** ;
-- La tuile **change d'apparence** quand elle est active : icône barrée, état allumé, libellé « Internet coupé ».
+- Active le **mode muet / silencieux** ;
+- Active le mode **Ne pas déranger (NPD)** en silence total ;
+- La tuile **change d'apparence** quand elle est active : icône cloche barrée, état allumé, libellé « Mode silence ».
 
-Un second appui restaure l'internet, la sonnerie et le filtre Ne pas déranger précédents.
+Un second appui restaure la sonnerie et le filtre Ne pas déranger précédents.
 
 ## Ajouter la tuile
 
 1. Installer l'APK (`app/build/outputs/apk/debug/app-debug.apk`).
 2. Ouvrir la barre de contrôle, appuyer sur le crayon (modifier), faire défiler jusqu'à **Anti-Alicia** et la glisser dans les tuiles actives.
 
-Au premier appui, Android demande l'autorisation **« Ne pas déranger »** : l'app ouvre directement le bon écran de réglages, il suffit d'accepter.
-
-## Limitation connue (Android 10+)
-
-Depuis Android 10, une app normale n'a plus le droit de couper le Wi-Fi / les données en silence. Sur Android 10+, l'app ouvre donc le **panneau Internet** du système (un seul appui de plus pour couper/relancer), tout en activant automatiquement le silence et le NPD. Sur Android 9 et moins, le Wi-Fi est coupé automatiquement.
+Au tout premier appui uniquement, Android demande l'autorisation **« Ne pas déranger »** : c'est la seule chose que l'app peut ouvrir, et une seule fois. Ensuite, plus rien ne s'ouvre jamais.
 
 ## Build
 
@@ -39,3 +34,13 @@ En local :
 ## License
 
 GPL-3.0 (voir [LICENSE](LICENSE)).
+
+---
+
+# Anti-Alicia (English)
+
+An **invisible** Android app: no launcher icon, no screen, it never opens anything. It only lives in the **Quick Settings control bar** as an **Anti-Alicia** tile.
+
+Tapping the tile enables **silent mode** and **Do Not Disturb** (total silence), and the tile changes appearance while active (crossed bell icon, active state, "Silent mode" label). Tapping again restores the previous ringer mode and DND filter.
+
+On the very first tap only, Android asks for the **"Do Not Disturb"** access permission — the only screen the app can ever open.
