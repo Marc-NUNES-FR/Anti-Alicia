@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Anti-Alicia</string>
-    <string name="tile_label">Anti-Alicia</string>
+    <string name="tile_label">Airplane mode</string>
     <string name="tile_label_active">Silent mode</string>
     <string name="tile_subtitle_active">Silent + Do not disturb</string>
 </resources>
